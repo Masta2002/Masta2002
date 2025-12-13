@@ -14,9 +14,12 @@ Here are some ideas to get you started:
 - 😄 Pronouns: ...
 - ⚡ Fun fact: ...
 -->
+
 ![Anurag's GitHub stats](https://github-readme-stats.vercel.app/api?username=Masta2002&show_icons=true&theme=transparent)
 
 ![GitHub Streak](https://streak-stats.demolab.com?user=Masta2002&theme=prussian&background=374159&dates=C7D1E3&currStreakNum=0074FF&sideLabels=84ADC4)
+
+![Top Langs](https://github-readme-stats.vercel.app/api/top-langs/?username=Masta2002&layout=compact&theme=vision-friendly-dark)
 
 ![Ashutosh's github activity graph](https://github-readme-activity-graph.vercel.app/graph?username=Masta2002&theme=react)
 
